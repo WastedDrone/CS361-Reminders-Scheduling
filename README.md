@@ -60,7 +60,7 @@ The date must be in YYYY-MM-DD format.
 The client must receive a reply before sending another request on the same socket.
 
 ## How to Receive Data
-After sending a request, the client receives the reply usig:
+After sending a request, the client receives the reply using:
 
 ```python
 reply = socket.recv_json()
